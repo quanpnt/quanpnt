@@ -1,3 +1,5 @@
+<img width="1584" height="396" alt="Banner" src="./banner.png" />
+
 # Hi there, I'm Quan (`quanpnt`) 👋
 
 **Software Engineering Student | Backend Developer, DevOps & Applied AI**
@@ -78,9 +80,16 @@ I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processi
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=quanpnt&show_icons=true&theme=tokyonight" alt="quanpnt's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=quanpnt&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=quanpnt&theme=tokyonight" alt="Profile Details" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=quanpnt&theme=tokyonight" alt="Top Languages" height="160" />
 </p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=quanpnt&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=quanpnt&theme=tokyonight" alt="GitHub Stats" height="165" />
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=quanpnt&bg_color=1B1B27&line=BF91F3&point=39BDAE&area=true&area_color=BF91F3&title_color=70A5FD&color=39BDAE&hide_border=true" alt="GitHub Activity Graph" />
 
 ---
 
