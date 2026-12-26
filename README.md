@@ -6,7 +6,6 @@ I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processi
 
 - 💼 **Experience:**
   - **Intern @ VinFast** *(Dec 2026 – Present · Hanoi)* — *Autonomous Driving R&D*: Designed and built an end-to-end PoC pipeline for **3D Neural Rendering & Safety-Critical Scenario Generation**, reconstructing real-world driving logs into editable 3D neural scenes (`Computer Vision`, `3D Reconstruction`).
-  - **Backend Intern @ FPT Software** *(Aug 2026 – Nov 2026 · HCMC)* — Backend development training & RESTful CRUD services.
 - 🎓 **Education:**
   - **VinUniversity** — *Artificial Intelligence* *(Nov 2026 – Feb 2027)*: Hands-on AI training program collaborating on real-world enterprise projects in an English-speaking environment.
   - **FPT University** — *Computer Software Engineering* *(2022 – Present)*
@@ -38,16 +37,13 @@ I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processi
 ![Spring Security](https://img.shields.io/badge/Spring_Security_6-6DB33F?style=flat-square&logo=spring-security&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven_3.9+-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Cloud, DevOps & SecOps**
 ![AWS](https://img.shields.io/badge/AWS_(EC2/S3/SQS/Lambda)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes_(RKE2)-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=flat-square&logo=vault&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
@@ -64,7 +60,6 @@ I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processi
 ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **AI, Computer Vision, Testing & Observability**
@@ -77,12 +72,6 @@ I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processi
 ![Grafana](https://img.shields.io/badge/Grafana_&_Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Jaeger](https://img.shields.io/badge/Jaeger-60D0E4?style=flat-square&logo=jaeger&logoColor=black)
 
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ---
 
