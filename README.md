@@ -36,7 +36,6 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security_6-6DB33F?style=flat-square&logo=spring-security&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven_3.9+-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Cloud, DevOps & SecOps**
@@ -66,10 +65,8 @@
 ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision_&_3D_Reconstruction-5C3EE8?style=flat-square)
 ![JUnit5](https://img.shields.io/badge/JUnit_5_&_Mockito-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana_&_Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Jaeger](https://img.shields.io/badge/Jaeger-60D0E4?style=flat-square&logo=jaeger&logoColor=black)
 
 
 ---
