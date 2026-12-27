@@ -4,8 +4,6 @@
 
 **Software Engineering Student | Backend Developer, DevOps & Applied AI**
 
-I build scalable **Multi-tenant SaaS** backends, **AI-assisted document processing** pipelines, **3D Neural Rendering** workflows, and **Cloud / Kubernetes** infrastructure with automated CI/CD, security hardening, and observability.
-
 - 💼 **Experience:**
   - **Intern @ VinFast** *(Dec 2026 – Present · Hanoi)* — *Autonomous Driving R&D*: Designed and built an end-to-end PoC pipeline for **3D Neural Rendering & Safety-Critical Scenario Generation**, reconstructing real-world driving logs into editable 3D neural scenes (`Computer Vision`, `3D Reconstruction`).
 - 🎓 **Education:**
